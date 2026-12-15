@@ -1,0 +1,13 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Кэш импорта и файлы редактора
+*.translation
+.mono/
+mono_crash.*.json
+
+# Архив шаблонов экспорта Godot (не сборка игры)
+*.tpz
+
+# Готовая игра в doudge/ (Doudge.exe, Doudge.pck и data_first_windows_x86_64) в репозиторий входит
