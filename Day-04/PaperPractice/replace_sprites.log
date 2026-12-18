@@ -1,0 +1,13 @@
+Idle_0 dim=<Struct 'Vector2D' (0x000001F8D193F588) {x: 200.000000, y: 200.000000}> pivot=<SpritePivotMode.BOTTOM_CENTER: 7>
+Run_0 dim=<Struct 'Vector2D' (0x000001F8D193FD08) {x: 200.000000, y: 200.000000}> pivot=<SpritePivotMode.BOTTOM_CENTER: 7>
+Run_1 dim=<Struct 'Vector2D' (0x000001F8CD217388) {x: 200.000000, y: 200.000000}> pivot=<SpritePivotMode.BOTTOM_CENTER: 7>
+Jump_0 dim=<Struct 'Vector2D' (0x000001F8D193FA88) {x: 200.000000, y: 200.000000}> pivot=<SpritePivotMode.BOTTOM_CENTER: 7>
+Fall_0 dim=<Struct 'Vector2D' (0x000001F8D193F308) {x: 200.000000, y: 200.000000}> pivot=<SpritePivotMode.BOTTOM_CENTER: 7>
+Death_0 dim=<Struct 'Vector2D' (0x000001F8D193F088) {x: 200.000000, y: 200.000000}> pivot=<SpritePivotMode.BOTTOM_CENTER: 7>
+FB_Hero_Idle fps=6 ['SPR_Idle_0']
+FB_Hero_Run fps=8 ['SPR_Run_0', 'SPR_Run_1']
+FB_Hero_Jump fps=8 ['SPR_Jump_0']
+FB_Hero_Fall fps=8 ['SPR_Fall_0']
+FB_Hero_Death fps=8 ['SPR_Death_0']
+hero saved=True scale=<Struct 'Vector' (0x000001F9B25521B0) {x: 1.000000, y: 1.000000, z: 1.000000}> idle=FB_Hero_Idle
+DONE
