@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Main-Class: ru.practice.coinquest.lwjgl3.Lwjgl3LauncherKt
+Enable-Native-Access: ALL-UNNAMED
+Multi-Release: true
+Add-Exports: java.base/jdk.internal.misc
+

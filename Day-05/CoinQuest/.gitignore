@@ -1,0 +1,20 @@
+# Сборка, кэш и логи Gradle
+.gradle/
+build/
+core/build/
+lwjgl3/build/
+.kotlin/
+
+# Файлы IntelliJ IDEA. Проект открывается из Gradle
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Системный мусор
+.DS_Store
+Thumbs.db
+
+# Исходники core/, lwjgl3/, assets/ и Gradle Wrapper в репозиторий входят
+# Готовая игра в CoinQuest-win/ (CoinQuest.exe, jar, app и runtime) в репозиторий входит
