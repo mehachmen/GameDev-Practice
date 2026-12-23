@@ -1,0 +1,16 @@
+# Блокировки и временные файлы Roblox Studio
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm.lock
+*.rbxmx.lock
+*.rbxl.bak
+*.rbxlx.bak
+
+# Логи
+*.log
+
+# Системный мусор
+.DS_Store
+Thumbs.db
+
+# Место RobloxTest.rbxl, экспорт RobloxTest.obj / .mtl и карты текстур в репозиторий входят

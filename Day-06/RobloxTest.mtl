@@ -1,0 +1,112 @@
+newmtl Spawnlocation1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Platform11_diff.png
+map_Kd Platform11_diff.png
+map_d Platform11_diff.png
+
+map_Bump Platform11_nmap.png
+
+newmtl Colorblock1Mtl
+Material Color
+Ka 0.867136 0.0545923 0.0545923
+Kd 0.867136 0.0545923 0.0545923
+Ks 0.0374058 0.00235496 0.00235496 
+
+d 1
+
+Ns 0
+
+map_Ka Colorblock1_diff.png
+map_Kd Colorblock1_diff.png
+map_d Colorblock1_diff.png
+
+map_Bump Colorblock1_nmap.png
+
+map_Ns Colorblock1_spec.png
+
+newmtl Baseplate2Mtl
+Material Color
+Ka 0 0 0
+Kd 0 0 0
+Ks 0 0 0 
+
+d 0.2
+
+Ns 0
+
+map_Ka Baseplate2_diff.png
+map_Kd Baseplate2_diff.png
+map_d Baseplate2_diff.png
+
+newmtl Platform51Mtl
+Material Color
+Ka 0.95737 0.612066 0.00411618
+Kd 0.95737 0.612066 0.00411618
+Ks 0.0300351 0.0192021 0.000129135 
+
+d 1
+
+Ns 0
+
+map_Ka Platform51_diff.png
+map_Kd Platform51_diff.png
+map_d Platform51_diff.png
+
+map_Bump Platform51_nmap.png
+
+map_Ns Platform51_spec.png
+
+newmtl Platform11Mtl
+Material Color
+Ka 0.0118813 0.56681 0.111299
+Kd 0.0118813 0.56681 0.111299
+Ks 0.00470594 0.224501 0.0440833 
+
+d 1
+
+Ns 0
+
+map_Ka Platform11_diff.png
+map_Kd Platform11_diff.png
+map_d Platform11_diff.png
+
+map_Bump Platform11_nmap.png
+
+newmtl Spawnlocation2Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Spawnlocation2_diff.png
+map_Kd Spawnlocation2_diff.png
+map_d Spawnlocation2_diff.png
+
+newmtl Baseplate1Mtl
+Material Color
+Ka 0.103634 0.103634 0.103634
+Kd 0.103634 0.103634 0.103634
+Ks 0.00650253 0.00650253 0.00650253 
+
+d 1
+
+Ns 0
+
+map_Ka Platform11_diff.png
+map_Kd Platform11_diff.png
+map_d Platform11_diff.png
+
+map_Bump Platform11_nmap.png
+
