@@ -29,7 +29,12 @@
 
 ## 4. Git: ветка, конфликт, LFS и репозиторий
 
-Не проверено. Ветка `feature/network` есть. Конфликт дня 9, Pull Request, тег, Release и чистый клон ещё не выполнялись в этом журнале.
+Конфликт проверен по логу студента [docs/git_conflict_merge_log.txt](docs/git_conflict_merge_log.txt)
+и скрину 3-way Merge Editor [docs/git_conflict_3way.png](docs/git_conflict_3way.png).
+На `master` порт стал `7100`, на `feature/network` — `7111`.
+`git merge master` дал конфликт в `Day-09/godot/settings.gd`.
+В результате оставлен `const PORT := 7099`. Merge-коммит `000a479` имеет двух родителей: `be89f7e` и `69383f1`.
+Pull Request, тег, Release и чистый клон ещё не выполнялись в этом журнале.
 
 ## 5. LibGDX: TCP, очередь и render без ожидания
 
