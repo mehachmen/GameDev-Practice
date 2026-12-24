@@ -1,0 +1,107 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://main.gd" id="1_main"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.62, 0.82, 0.95, 1)
+
+[node name="Menu" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -180.0
+offset_top = -140.0
+offset_right = 180.0
+offset_bottom = 140.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Menu"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Лягушки: монеты"
+horizontal_alignment = 1
+
+[node name="IpEdit" type="LineEdit" parent="Menu"]
+layout_mode = 2
+placeholder_text = "IP сервера"
+text = "127.0.0.1"
+
+[node name="HostButton" type="Button" parent="Menu"]
+layout_mode = 2
+text = "Host"
+
+[node name="JoinButton" type="Button" parent="Menu"]
+layout_mode = 2
+text = "Join"
+
+[node name="StatusLabel" type="Label" parent="Menu"]
+layout_mode = 2
+text = "Нажмите Host или Join."
+autowrap_mode = 3
+horizontal_alignment = 1
+
+[node name="SessionPanel" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.18, 0.28, 0.22, 1)
+
+[node name="SessionLabel" type="Label" parent="SessionPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -40.0
+offset_right = 240.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 22
+text = "Сессия"
+horizontal_alignment = 1
+
+[node name="DisconnectButton" type="Button" parent="SessionPanel"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -80.0
+offset_top = -64.0
+offset_right = 80.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Отключиться"
+
+[connection signal="pressed" from="Menu/HostButton" to="." method="_on_host_pressed"]
+[connection signal="pressed" from="Menu/JoinButton" to="." method="_on_join_pressed"]
+[connection signal="pressed" from="SessionPanel/DisconnectButton" to="." method="_on_disconnect_pressed"]
