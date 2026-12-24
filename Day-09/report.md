@@ -34,7 +34,10 @@
 На `master` порт стал `7100`, на `feature/network` — `7111`.
 `git merge master` дал конфликт в `Day-09/godot/settings.gd`.
 В результате оставлен `const PORT := 7099`. Merge-коммит `000a479` имеет двух родителей: `be89f7e` и `69383f1`.
-Pull Request, тег, Release и чистый клон ещё не выполнялись в этом журнале.
+Клиентский коммит дэша — `c85a181`, серверный — `f1bebaa`.
+`.gitattributes` закоммичен в `5ff89ed`. `git lfs ls-files` показывает PNG дня 9, включая скрины в `docs/`.
+`git check-ignore -v` подтвердил правила для `Day-09/godot/.godot`, `Day-09/libgdx/build/out`, `Day-09/libgdx/.gradle/x` и `Day-09/unreal/PaperPractice/Saved/Logs/x.log`.
+Pull Request, новый тег, Release и чистый клон ещё не выполнялись. Тег `v0.9.0` уже занят коммитом `6b0611e`, его нельзя ставить повторно.
 
 ## 5. LibGDX: TCP, очередь и render без ожидания
 
@@ -46,3 +49,23 @@ Pull Request, тег, Release и чистый клон ещё не выполн�
 Окно не зависло: 167 кадров за 3.3 с и max delta 0.023 с далеки от паузы в 3 секунды.
 Сбор артефакта на этом скрине не показан: HUD остался `Артефакты: 0 / 5`.
 Предыдущий ложный таймаут сохранён в [docs/libgdx_client_timeout.txt](docs/libgdx_client_timeout.txt).
+
+## Чек-лист
+
+Отмечено только то, что подтверждено логом, скрином или командой проверки.
+
+| Пункт | Статус |
+|---|---|
+| Roblox: remote в ReplicatedStorage | Проверено в открытом месте ChaseObby: `ReplicatedStorage.RequestDash` |
+| Roblox: сервер проверяет аргументы, состояние, кулдаун | Частично: лог одного игрока показал кулдаун и `лишний аргумент`. Два игрока не проверены |
+| Roblox: клиент переживает отсутствие ответа | Не проверено после появления сервера |
+| Godot: сигналы, `@rpc`, проверка отправителя, Spawner, Synchronizer, authority | Не проверено. Есть только Host/Join в коде, лог запуска не прислан |
+| Unreal: `bReplicates`, `DOREPLIFETIME`, RPC с `HasAuthority`, relevancy | Проверено логами и скринами PIE, с оговоркой про cull |
+| LibGDX: сеть не блокирует render | Проверено логом задержки: 167 кадров за 3313 мс |
+| Git: feature-ветка, атомарные коммиты клиента и сервера | Проверено: `feature/network`, `c85a181`, `f1bebaa` |
+| Git: конфликт решён | Проверено merge-коммитом `000a479` и скрином 3-way редактора |
+| Git: PR | Не сделано |
+| `.gitignore` | Проверено `git check-ignore -v` |
+| LFS | Проверено: `.gitattributes` в истории, `git lfs ls-files` показывает PNG дня 9 |
+| Тег и релиз | Не сделано. Имя `v0.9.0` уже занято |
+| Чистый клон и ссылки README в инкогнито | Не сделано |
