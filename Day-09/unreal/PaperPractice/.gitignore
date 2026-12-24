@@ -1,0 +1,24 @@
+# Сборка, кэш и логи Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Файлы Visual Studio и Rider. Решение можно сгенерировать из .uproject
+.vs/
+.idea/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.opendb
+*.sdf
+
+# Системный мусор
+.DS_Store
+Thumbs.db
+
+# Исходники Source/, контент Content/, конфиги Config/ и RawSprites/ в репозиторий входят
