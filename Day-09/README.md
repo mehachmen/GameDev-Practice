@@ -11,7 +11,7 @@
 | [roblox/](roblox/) | Место и скрипты Roblox |
 | [godot/](godot/) | Проект Godot 4. Порт сети задаётся в [godot/settings.gd](godot/settings.gd) |
 | [unreal/](unreal/) | Проект Unreal |
-| [libgdx/](libgdx/) | Проект LibGDX |
+| [libgdx/](libgdx/) | Копия CoinQuest дня 5 с TCP через Gdx.net, порт 7109 |
 | [docs/](docs/) | Логи проверок для отчёта, файлы `.txt` |
 | [report.md](report.md) | Журнал лабораторных |
 | [DashConfig.lua](DashConfig.lua) | Серверные числа дэша ChaseObby |
@@ -20,8 +20,10 @@
 
 ## Запуск
 
-Каркас ещё не содержит игровых проектов. Запуск появится после лабораторных. Для клонирования репозитория нужен Git LFS.
+Unreal: открыть `unreal/PaperPractice/PaperPractice.uproject`.
+LibGDX: из `libgdx/` выполнить `.\gradlew.bat lwjgl3:run --args="--server"` и отдельно клиент `--join=127.0.0.1`.
+Для клонирования репозитория нужен Git LFS.
 
 ## Проверка
 
-Пока ничего не запускалось. Отметки «проверено» появятся только после настоящего прогона.
+Отметки «проверено» стоят только в [report.md](report.md) после настоящего прогона.

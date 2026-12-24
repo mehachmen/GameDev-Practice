@@ -1,0 +1,25 @@
+﻿Student delay check screenshot. Console text was readable.
+
+Client HUD:
+Сеть: задержка проверена  кадры: 2343  FPS: 51  ответ 3313 мс, кадров 167, max delta 0.023 с
+
+Server HUD:
+Сеть: сервер, клиентов 1, порт 7109  кадры: 2793  FPS: 50
+
+Client log:
+[CoinQuest] окно открыто, роль CLIENT
+[CoinQuest] клиент подключается к 127.0.0.1:7109
+[CoinQuest] HELLO отправлен, версия 1
+[CoinQuest] WELCOME, номер игрока 1
+[CoinQuest] STATE: маска 31, счёт 0
+[CoinQuest] отправлен DELAY
+[CoinQuest] DELAY_OK через 3313 мс, сервер держал 3000 мс
+[CoinQuest] ответ 3313 мс, кадров 167, max delta 0,023 с
+
+Server log:
+[CoinQuest] окно открыто, роль SERVER
+[CoinQuest] сервер слушает порт 7109, задержка ответа 3000 мс
+[CoinQuest] клиент 1 подключился: /127.0.0.1:54051
+[CoinQuest] HELLO от клиента 1, версия 1
+[CoinQuest] DELAY от клиента 1: рабочий поток сервера ждёт 3000 мс
+[CoinQuest] DELAY_OK отправлен клиенту 1

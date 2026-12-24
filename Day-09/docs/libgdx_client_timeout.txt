@@ -1,0 +1,19 @@
+﻿Student server log after --server --delay-ms=3000. Console still showed UTF-8 as CP866.
+Decoded:
+[CoinQuest] окно открыто, роль SERVER
+[CoinQuest] сервер слушает порт 7109, задержка ответа 3000 мс
+[CoinQuest] клиент 1 подключился: /127.0.0.1:63854
+[CoinQuest] HELLO от клиента 1, версия 1
+[CoinQuest] клиент 1 отключён: сокет закрыт
+[CoinQuest] dispose: сокеты и потоки закрыты
+
+Student client log after --join=127.0.0.1:
+Decoded:
+[CoinQuest] окно открыто, роль CLIENT
+[CoinQuest] клиент подключается к 127.0.0.1:7109
+[CoinQuest] HELLO отправлен, версия 1
+[CoinQuest] WELCOME, номер игрока 1
+[CoinQuest] STATE: маска 31, счёт 0
+[CoinQuest] таймаут: render продолжал идти, кадров 1205
+[CoinQuest] таймаут: render продолжал идти, кадров 1687
+[CoinQuest] dispose: сокеты и потоки закрыты
