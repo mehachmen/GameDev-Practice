@@ -1,0 +1,31 @@
+# Godot 4 cache
+.godot/
+
+# Builds and packaged output
+build/
+dist/
+
+# Gradle and IntelliJ IDEA
+.gradle/
+.idea/
+*.iml
+local.properties
+
+# Unreal Engine generated files
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+
+# Logs. Report logs stay in docs/ as .txt
+*.log
+
+# Roblox Studio lock files
+*.rbxl.lock
+*.rbxlx.lock
+
+# OS junk
+.DS_Store
+
+# Godot *.uid files are tracked on purpose

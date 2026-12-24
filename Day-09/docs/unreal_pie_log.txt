@@ -1,0 +1,123 @@
+Unreal PIE log from the student, 2026-12-24.
+Project that produced LogPaperNet: Day-09/unreal/PaperPractice (BP_Hero_C).
+PaperNet.uproject appears only in the recently opened files list.
+Screenshot of two windows: docs/unreal_pie_two_windows.png
+
+LogDesktopPlatform: Found project "(ProjectName="C:/Users/mox/OneDrive/Desktop/GameDev-Practice/Day-09/unreal/PaperNet.uproject",LastOpenTime=2026.12.24-12.42.52)" in recently opened files
+LogDesktopPlatform: Found project "(ProjectName="C:/Users/mox/OneDrive/Desktop/GameDev-Practice/Day-09/unreal/PaperNet.uproject",LastOpenTime=2026.12.24-12.42.52)" in recently opened files
+LogPaperNet: BeginPlay BP_Hero_C_0 Health=70 Kits=2 Role=3 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_1 Health=70 Kits=2 Role=3 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_0 Health=70 Kits=2 Role=2 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_0 Health=70 Kits=2 Role=2 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_1 Health=70 Kits=2 Role=1 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_1 Health=70 Kits=2 Role=1 Cull=900
+LogPaperNet: OnRep_KitCount BP_Hero_C_1 Kits=3
+LogPaperNet: OnRep_KitCount BP_Hero_C_0 Kits=3
+LogPaperNet: ServerUseItem from BP_Hero_C_1 item=Medkit Health=70 Kits=3
+LogPaperNet: MulticastPlayHealEffect on BP_Hero_C_1
+LogPaperNet: аптечка использована, HP 100, осталось 2
+LogPaperNet: OnRep_Health BP_Hero_C_1 Health=100
+LogPaperNet: OnRep_KitCount BP_Hero_C_1 Kits=2
+LogPaperNet: ClientUseItemResult success=1 аптечка использована, HP 100, осталось 2
+LogPaperNet: MulticastPlayHealEffect on BP_Hero_C_0
+LogPaperNet: OnRep_Health BP_Hero_C_0 Health=100
+LogPaperNet: OnRep_KitCount BP_Hero_C_0 Kits=2
+LogPaperNet: ServerUseItem from BP_Hero_C_1 item=Medkit Health=100 Kits=2
+LogPaperNet: Warning: отклонено: здоровье уже полное
+LogPaperNet: ClientUseItemResult success=0 отклонено: здоровье уже полное
+LogPaperNet: BP_Hero_C_1 took damage, Health=85
+LogPaperNet: OnRep_Health BP_Hero_C_0 Health=85
+LogPaperNet: BP_Hero_C_1 took damage, Health=70
+LogPaperNet: OnRep_Health BP_Hero_C_0 Health=70
+LogPaperNet: BP_Hero_C_1 took damage, Health=55
+LogPaperNet: OnRep_Health BP_Hero_C_0 Health=55
+LogPaperNet: ServerUseItem from BP_Hero_C_1 item=Medkit Health=55 Kits=2
+LogPaperNet: MulticastPlayHealEffect on BP_Hero_C_1
+LogPaperNet: аптечка использована, HP 85, осталось 1
+LogPaperNet: ClientUseItemResult success=1 аптечка использована, HP 85, осталось 1
+LogPaperNet: MulticastPlayHealEffect on BP_Hero_C_0
+LogPaperNet: OnRep_Health BP_Hero_C_0 Health=85
+LogPaperNet: OnRep_KitCount BP_Hero_C_0 Kits=1
+LogPaperNet: BeginPlay BP_Hero_C_0 Health=70 Kits=2 Role=3 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_1 Health=70 Kits=2 Role=3 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_0 Health=70 Kits=2 Role=2 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_0 Health=70 Kits=2 Role=2 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_1 Health=70 Kits=2 Role=1 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_1 Health=70 Kits=2 Role=1 Cull=900
+LogPaperNet: OnRep_KitCount BP_Hero_C_0 Kits=3
+LogPaperNet: OnRep_KitCount BP_Hero_C_1 Kits=3
+LogPaperNet: ServerUseItem from BP_Hero_C_1 item=Medkit Health=70 Kits=2
+LogPaperNet: MulticastPlayHealEffect on BP_Hero_C_1
+LogPaperNet: аптечка использована, HP 100, осталось 1
+LogPaperNet: OnRep_Health BP_Hero_C_1 Health=100
+LogPaperNet: OnRep_KitCount BP_Hero_C_1 Kits=1
+LogPaperNet: ClientUseItemResult success=1 аптечка использована, HP 100, осталось 1
+LogPaperNet: MulticastPlayHealEffect on BP_Hero_C_0
+LogPaperNet: OnRep_Health BP_Hero_C_0 Health=100
+LogPaperNet: OnRep_KitCount BP_Hero_C_0 Kits=1
+LogPaperNet: ServerUseItem from BP_Hero_C_1 item=Medkit Health=100 Kits=1
+LogPaperNet: Warning: отклонено: здоровье уже полное
+LogPaperNet: ClientUseItemResult success=0 отклонено: здоровье уже полное
+LogPaperNet: ServerUseItem from BP_Hero_C_1 item=FakeItem Health=100 Kits=1
+LogPaperNet: Warning: отклонено: неизвестный предмет FakeItem
+LogPaperNet: ClientUseItemResult success=0 отклонено: неизвестный предмет FakeItem
+LogPaperNet: ServerUseItem from BP_Hero_C_1 item=FakeItem Health=100 Kits=1
+LogPaperNet: Warning: отклонено: неизвестный предмет FakeItem
+LogPaperNet: ClientUseItemResult success=0 отклонено: неизвестный предмет FakeItem
+LogPaperNet: ServerUseItem from BP_Hero_C_1 item=FakeItem Health=100 Kits=1
+LogPaperNet: Warning: отклонено: неизвестный предмет FakeItem
+LogPaperNet: ClientUseItemResult success=0 отклонено: неизвестный предмет FakeItem
+LogPaperNet: ServerUseItem from BP_Hero_C_1 item=FakeItem Health=100 Kits=1
+LogPaperNet: Warning: отклонено: неизвестный предмет FakeItem
+LogPaperNet: ClientUseItemResult success=0 отклонено: неизвестный предмет FakeItem
+LogPaperNet: ServerUseItem from BP_Hero_C_1 item=FakeItem Health=100 Kits=1
+LogPaperNet: Warning: отклонено: неизвестный предмет FakeItem
+LogPaperNet: ClientUseItemResult success=0 отклонено: неизвестный предмет FakeItem
+LogPaperNet: BeginPlay BP_Hero_C_0 Health=70 Kits=2 Role=3 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_1 Health=70 Kits=2 Role=3 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_0 Health=70 Kits=2 Role=2 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_0 Health=70 Kits=2 Role=2 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_1 Health=70 Kits=2 Role=1 Cull=900
+LogPaperNet: BeginPlay BP_Hero_C_1 Health=70 Kits=2 Role=1 Cull=900
+LogPaperNet: OnRep_KitCount BP_Hero_C_0 Kits=3
+LogPaperNet: OnRep_KitCount BP_Hero_C_1 Kits=3
+LogPaperNet: BP_Hero_C_1 took damage, Health=55
+LogPaperNet: OnRep_Health BP_Hero_C_0 Health=55
+LogPaperNet: ServerUseItem from BP_Hero_C_0 item=Medkit Health=70 Kits=3
+LogPaperNet: MulticastPlayHealEffect on BP_Hero_C_0
+LogPaperNet: аптечка использована, HP 100, осталось 2
+LogPaperNet: ClientUseItemResult success=1 аптечка использована, HP 100, осталось 2
+LogPaperNet: MulticastPlayHealEffect on BP_Hero_C_0
+LogPaperNet: OnRep_Health BP_Hero_C_0 Health=100
+LogPaperNet: OnRep_KitCount BP_Hero_C_0 Kits=2
+LogPaperNet: ServerUseItem from BP_Hero_C_0 item=Medkit Health=100 Kits=2
+LogPaperNet: Warning: отклонено: здоровье уже полное
+LogPaperNet: ClientUseItemResult success=0 отклонено: здоровье уже полное
+LogPaperNet: ServerUseItem from BP_Hero_C_0 item=Medkit Health=100 Kits=2
+LogPaperNet: Warning: отклонено: здоровье уже полное
+LogPaperNet: ClientUseItemResult success=0 отклонено: здоровье уже полное
+LogPaperNet: BP_Hero_C_0 took damage, Health=85
+LogPaperNet: OnRep_Health BP_Hero_C_0 Health=85
+LogPaperNet: BP_Hero_C_0 took damage, Health=70
+LogPaperNet: OnRep_Health BP_Hero_C_0 Health=70
+LogPaperNet: ServerUseItem from BP_Hero_C_0 item=Medkit Health=70 Kits=2
+LogPaperNet: MulticastPlayHealEffect on BP_Hero_C_0
+LogPaperNet: аптечка использована, HP 100, осталось 1
+LogPaperNet: ClientUseItemResult success=1 аптечка использована, HP 100, осталось 1
+LogPaperNet: MulticastPlayHealEffect on BP_Hero_C_0
+LogPaperNet: OnRep_Health BP_Hero_C_0 Health=100
+LogPaperNet: OnRep_KitCount BP_Hero_C_0 Kits=1
+LogPaperNet: BP_Hero_C_0 took damage, Health=85
+LogPaperNet: OnRep_Health BP_Hero_C_0 Health=85
+LogPaperNet: ServerUseItem from BP_Hero_C_0 item=Medkit Health=85 Kits=1
+LogPaperNet: Warning: отклонено: кулдаун ещё не прошёл
+LogPaperNet: ClientUseItemResult success=0 отклонено: кулдаун ещё не прошёл
+LogPaperNet: ServerUseItem from BP_Hero_C_0 item=Medkit Health=85 Kits=1
+LogPaperNet: Warning: отклонено: кулдаун ещё не прошёл
+LogPaperNet: ClientUseItemResult success=0 отклонено: кулдаун ещё не прошёл
+LogPaperNet: ServerUseItem from BP_Hero_C_0 item=FakeItem Health=85 Kits=1
+LogPaperNet: Warning: отклонено: неизвестный предмет FakeItem
+LogPaperNet: ClientUseItemResult success=0 отклонено: неизвестный предмет FakeItem
+LogPaperNet: ServerUseItem from BP_Hero_C_0 item=FakeItem Health=85 Kits=1
+LogPaperNet: Warning: отклонено: неизвестный предмет FakeItem
+LogPaperNet: ClientUseItemResult success=0 отклонено: неизвестный предмет FakeItem

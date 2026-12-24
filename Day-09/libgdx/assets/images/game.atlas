@@ -1,0 +1,55 @@
+
+game.png
+size: 1024, 256
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+coin
+  rotate: false
+  xy: 260, 10
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+enemy
+  rotate: false
+  xy: 518, 88
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ground
+  rotate: false
+  xy: 2, 162
+  size: 512, 54
+  orig: 512, 54
+  offset: 0, 0
+  index: -1
+platform_large
+  rotate: false
+  xy: 2, 76
+  size: 352, 84
+  orig: 352, 84
+  offset: 0, 0
+  index: -1
+platform_medium
+  rotate: false
+  xy: 2, 2
+  size: 256, 72
+  orig: 256, 72
+  offset: 0, 0
+  index: -1
+platform_small
+  rotate: false
+  xy: 356, 96
+  size: 160, 64
+  orig: 160, 64
+  offset: 0, 0
+  index: -1
+player_idle
+  rotate: false
+  xy: 648, 88
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

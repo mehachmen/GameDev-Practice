@@ -1,0 +1,15 @@
+git merge master
+Auto-merging Day-09/godot/settings.gd
+CONFLICT (content): Merge conflict in Day-09/godot/settings.gd
+Automatic merge failed; fix conflicts and then commit the result.
+
+Resolution: Day-09/godot/settings.gd -> const PORT := 7099
+
+git commit -m "merge master into feature/network and keep port 7099"
+
+*   000a479 (HEAD -> feature/network) merge master into feature/network and keep port 7099
+|\
+| * 69383f1 (master) set master network port to 7100
+* | be89f7e set feature network port to 7111
+|/
+* 5ff89ed add network lab skeleton and Git LFS for png

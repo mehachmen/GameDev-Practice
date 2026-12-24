@@ -1,0 +1,17 @@
+images/game.atlas
+images/game.png
+images/moon_background.png
+raw/coin.png
+raw/enemy.png
+raw/ground.png
+raw/platform_large.png
+raw/platform_medium.png
+raw/platform_small.png
+raw/player_idle.png
+ui/default.fnt
+ui/default.png
+ui/hud.fnt
+ui/hud.png
+ui/uiskin.atlas
+ui/uiskin.json
+ui/uiskin.png

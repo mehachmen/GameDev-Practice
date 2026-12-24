@@ -1,0 +1,12 @@
+﻿Student server log, console showed UTF-8 Russian as CP866.
+Decoded meaning:
+[CoinQuest] окно открыто, роль SERVER
+[CoinQuest] сервер слушает порт 7109, задержка ответа 0 мс
+[CoinQuest] сервер слушает порт 7109, задержка ответа 0 мс
+[CoinQuest] dispose: сокеты и потоки закрыты
+
+Original paste:
+[CoinQuest] юъэю юЄъЁ√Єю, Ёюы№ SERVER
+[CoinQuest] ёхЁтхЁ ёыє°рхЄ яюЁЄ 7109, чрфхЁцър юЄтхЄр 0 ьё
+[CoinQuest] ёхЁтхЁ ёыє°рхЄ яюЁЄ 7109, чрфхЁцър юЄтхЄр 0 ьё
+[CoinQuest] dispose: ёюъхЄ√ ш яюЄюъш чръЁ√Є√
