@@ -35,8 +35,8 @@ void APaperPlayerController::SetupInputComponent()
     if (InputComponent)
     {
         // Иначе Esc не снимет паузу: мир остановлен и обычный ввод не тикает
-        InputComponent->bExecuteWhenPaused = true;
-        InputComponent->BindKey(EKeys::Escape, IE_Pressed, this, &APaperPlayerController::TogglePause);
+        FInputKeyBinding& PauseBinding = InputComponent->BindKey(EKeys::Escape, IE_Pressed, this, &APaperPlayerController::TogglePause);
+        PauseBinding.bExecuteWhenPaused = true;
     }
 }
 
