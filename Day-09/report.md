@@ -4,7 +4,13 @@
 
 ## 1. Roblox: RemoteEvent с серверной проверкой
 
-Не проверено. Есть клиентский скрипт [roblox/DashClient.luau](roblox/DashClient.luau). Серверный обработчик, кулдаун и лог Output не присланы.
+Частично проверено по логу студента [docs/roblox_dash_server_one_player.txt](docs/roblox_dash_server_one_player.txt)
+и скрину [docs/roblox_dash_server_one_player.png](docs/roblox_dash_server_one_player.png).
+Сервер принял дэш игрока `mehachmem (2816642142)`, сразу отклонил повтор из‑за кулдауна,
+через несколько секунд снова разрешил дэш и снова отклонил повтор.
+После `FireServer("hack")` сервер ответил `лишний аргумент`, эта же надпись видна на клиенте.
+В логе только один `UserId`. Второго игрока, двух разных `UserId` и независимых кулдаунов нет.
+Проверка Server & Clients на двух игроков ещё не закрыта.
 
 ## 2. Godot: два игрока в локальной сети
 

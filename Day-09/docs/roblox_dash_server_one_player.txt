@@ -1,0 +1,6 @@
+16:52:29.079  [DashServer] dash mehachmem (2816642142)  -  Server - DashServer:138
+16:52:30.229  [DashServer] reject mehachmem (2816642142): кулдаун ещё не прошёл  -  Server - DashServer:52
+16:52:32.629  [DashServer] dash mehachmem (2816642142)  -  Server - DashServer:138
+16:52:33.879  [DashServer] reject mehachmem (2816642142): кулдаун ещё не прошёл  -  Server - DashServer:52
+16:54:06.718  > game.ReplicatedStorage.RequestDash:FireServer("hack")  -  Studio
+16:54:06.755  [DashServer] reject mehachmem (2816642142): лишний аргумент  -  Server - DashServer:52

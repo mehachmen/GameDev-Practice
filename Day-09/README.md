@@ -10,7 +10,7 @@
 
 | Часть | Состояние |
 |---|---|
-| Roblox | Клиентский дэш на `Q` и кнопке. Серверный обработчик ещё не закрыт |
+| Roblox | Клиент шлёт `RequestDash`. Сервер проверяет кулдаун, землю и лишние аргументы. Проверка на двух игроков ещё не закрыта |
 | Godot | Host/Join по ENet, порт из `godot/settings.gd`. Синхронизация игроков ещё не закрыта |
 | Unreal | Копия PaperPractice: репликация здоровья и аптечек, `ServerUseItem`, relevancy |
 | LibGDX | Копия CoinQuest: TCP через `Gdx.net`, очередь сообщений, проверка `F` при задержке 3000 мс |
@@ -58,7 +58,7 @@ chcp 65001
 .\gradlew.bat lwjgl3:run --args="--join=127.0.0.1"
 ```
 
-Roblox: открыть место ChaseObby в Roblox Studio. Клиентский скрипт лежит в [roblox/DashClient.luau](roblox/DashClient.luau).
+Roblox: открыть место ChaseObby в Roblox Studio. Клиентский скрипт лежит в [roblox/DashClient.luau](roblox/DashClient.luau), серверный — в [roblox/DashServer.luau](roblox/DashServer.luau).
 
 ### Linux
 
@@ -110,14 +110,14 @@ Unreal на macOS открывается тем же `.uproject`, если ус�
 
 ## Технические решения
 
-- Roblox: клиент вызывает `RequestDash:FireServer()` без аргументов и ждёт ответ 2 секунды
+- Roblox: клиент вызывает `RequestDash:FireServer()` без аргументов и ждёт ответ 2 секунды. Сервер проверяет персонажа, здоровье, землю, кулдаун и лишние аргументы
 - Godot: `NetworkManager` создаёт `ENetMultiplayerPeer`, порт читается только из `settings.gd`
 - Unreal: у героя `bReplicates` и `SetReplicateMovement(true)`, `Health` и `KitCount` идут через `DOREPLIFETIME`, серверные RPC проверяют `HasAuthority()`
 - LibGDX: сокеты открывает `Gdx.net`, сеть работает в отдельных потоках, `render()` забирает очередь через `poll()`
 
 ## Ограничения
 
-- Серверный дэш Roblox в этой ветке ещё не доведён до проверки кулдауна и состояния
+- Серверный дэш Roblox проверен логом одного игрока. Проверка Server & Clients на двух игроков ещё не закрыта
 - Godot пока поднимает соединение. Два персонажа, `@rpc`, Spawner и Synchronizer ещё не собраны
 - В LibGDX на проверенном скрине видна задержка `F`. Сбор артефакта на том скрине не показан
 - Старый черновик `unreal/PaperNet.uproject` не является рабочей копией. Рабочий проект — `unreal/PaperPractice`
