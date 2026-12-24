@@ -37,7 +37,15 @@
 Клиентский коммит дэша — `c85a181`, серверный — `f1bebaa`.
 `.gitattributes` закоммичен в `5ff89ed`. `git lfs ls-files` показывает PNG дня 9, включая скрины в `docs/`.
 `git check-ignore -v` подтвердил правила для `Day-09/godot/.godot`, `Day-09/libgdx/build/out`, `Day-09/libgdx/.gradle/x` и `Day-09/unreal/PaperPractice/Saved/Logs/x.log`.
-Pull Request, новый тег, Release и чистый клон ещё не выполнялись. Тег `v0.9.0` уже занят коммитом `6b0611e`, его нельзя ставить повторно.
+Pull Request проверен: https://github.com/mehachmen/GameDev-Practice/pull/1 слит обычным merge commit `e3cc205`.
+Аннотированный тег `v0.9.1` запушен и указывает на `e3cc205`. Release: https://github.com/mehachmen/GameDev-Practice/releases/tag/v0.9.1
+Архив сборки к Release не приложен: готового zip в Day-09 нет, у Godot нет `export_presets.cfg`.
+Чистый клон сделан в `clone/GameDev-Practice-clean`. Картинки дня 9 открылись как настоящие PNG.
+Предупреждение клона про 90 старых PNG дней 1–7 ожидаемо: они попали в историю до LFS.
+Запуск из клона проверен скрином [docs/clean_clone_libgdx_server.png](docs/clean_clone_libgdx_server.png)
+и записью [docs/clean_clone_libgdx_server.txt](docs/clean_clone_libgdx_server.txt): окно `CoinQuest server`, FPS 51.
+Консольный лог студента пришёл кракозябрами, поэтому запуск подтверждён скрином окна.
+Ссылки README, отчёта, Release и картинки студент проверил в инкогнито и ответил, что всё видно. Отдельных скринов этих страниц нет.
 
 ## 5. LibGDX: TCP, очередь и render без ожидания
 
@@ -64,8 +72,8 @@ Pull Request, новый тег, Release и чистый клон ещё не в
 | LibGDX: сеть не блокирует render | Проверено логом задержки: 167 кадров за 3313 мс |
 | Git: feature-ветка, атомарные коммиты клиента и сервера | Проверено: `feature/network`, `c85a181`, `f1bebaa` |
 | Git: конфликт решён | Проверено merge-коммитом `000a479` и скрином 3-way редактора |
-| Git: PR | Не сделано |
+| Git: PR | Проверено: PR #1 слит merge-коммитом `e3cc205` |
 | `.gitignore` | Проверено `git check-ignore -v` |
 | LFS | Проверено: `.gitattributes` в истории, `git lfs ls-files` показывает PNG дня 9 |
-| Тег и релиз | Не сделано. Имя `v0.9.0` уже занято |
-| Чистый клон и ссылки README в инкогнито | Не сделано |
+| Тег и релиз | Частично: тег и Release `v0.9.1` есть, архива сборки нет |
+| Чистый клон и ссылки README в инкогнито | Клон и запуск LibGDX проверены скрином. Ссылки студент подтвердил ответом «всё видно», без скринов страниц |

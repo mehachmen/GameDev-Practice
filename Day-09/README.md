@@ -14,7 +14,7 @@
 | Godot | Host/Join по ENet, порт из `godot/settings.gd`. Синхронизация игроков ещё не закрыта |
 | Unreal | Копия PaperPractice: репликация здоровья и аптечек, `ServerUseItem`, relevancy |
 | LibGDX | Копия CoinQuest: TCP через `Gdx.net`, очередь сообщений, проверка `F` при задержке 3000 мс |
-| Git | Ветка `feature/network`, конфликт `PORT` решён merge-коммитом. Push, PR, тег, Release и чистый клон ещё не сделаны |
+| Git | Ветка `feature/network`, конфликт `PORT` решён, PR #1 слит в `master`, тег и Release `v0.9.1`. Чистый клон запустил LibGDX-сервер |
 
 Подробный журнал с ссылками на логи лежит в [report.md](report.md).
 
@@ -122,8 +122,10 @@ Unreal на macOS открывается тем же `.uproject`, если ус�
 - Godot пока поднимает соединение. Два персонажа, `@rpc`, Spawner и Synchronizer ещё не собраны
 - В LibGDX на проверенном скрине видна задержка `F`. Сбор артефакта на том скрине не показан
 - Старый черновик `unreal/PaperNet.uproject` не является рабочей копией. Рабочий проект — `unreal/PaperPractice`
-- Конфликт Git по `settings.gd` решён, порт снова `7099`. Pull Request, тег, Release и чистый клон ещё не сделаны
-- Сборки и архивы в Git не кладутся. В `godot/` пока нет `export_presets.cfg`, поэтому архив Godot к Release ещё нельзя приложить
+- Конфликт Git по `settings.gd` решён, порт снова `7099`. PR: https://github.com/mehachmen/GameDev-Practice/pull/1
+- Release `v0.9.1`: https://github.com/mehachmen/GameDev-Practice/releases/tag/v0.9.1. Архив сборки к релизу не приложен
+- Сборки и архивы в Git не кладутся. В `godot/` пока нет `export_presets.cfg`
+- Roblox на двух игроков и синхронизация Godot ещё не закрыты
 
 ## Git LFS
 

@@ -1,0 +1,16 @@
+Clone folder: C:\Users\mox\OneDrive\Desktop\clone\GameDev-Practice-clean
+
+git clone https://github.com/mehachmen/GameDev-Practice.git GameDev-Practice-clean
+Cloning succeeded. Git LFS filtered 42 files.
+Warning: 90 old Day-01..Day-07 PNG files were stored as regular files before LFS.
+
+Launch from clone:
+C:\Users\mox\OneDrive\Desktop\clone\GameDev-Practice-clean\Day-09\libgdx
+chcp 65001
+Active code page: 65001
+.\gradlew.bat lwjgl3:run --args="--server"
+
+Student console text was garbled, but the screenshot shows:
+- window title CoinQuest server
+- HUD: STATE, server score 1, frames 1031, FPS 51
+- artifacts 1/5
